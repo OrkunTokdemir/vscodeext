@@ -18,7 +18,7 @@ build() {
 
   goreleaser release --snapshot --clean
   if [[ $? -ne 0 ]]; then
-      exit $1
+      exit 1
   fi
 
   # copy to qt-core
